@@ -99,7 +99,7 @@ else
 FORMAT_SOURCES := $(shell find src board -type f \( -name '*.c' -o -name '*.h' \) -not -path 'src/generated/*')
 endif
 
-.DEFAULT_GOAL := help
+.DEFAULT_GOAL := all
 
 # Build the Docker development image before any containerized app build.
 .PHONY: docker-image
